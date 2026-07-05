@@ -1,0 +1,6 @@
+numpy==1.26.4
+opencv-python==4.12.0.88
+dlib==19.24.1
+imutils==0.5.4
+pygame==2.5.2
+plyer==2.1.0
